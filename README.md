@@ -35,7 +35,6 @@ Here are some of the projects I’ve been working on:
 ## 🌐 Contact
 
 
-- LinkedIn: https://www.linkedin.com/in/yohan-yapo-900ab8320/
 - Email: evans.yohan.7@proton.me
 
 ---
